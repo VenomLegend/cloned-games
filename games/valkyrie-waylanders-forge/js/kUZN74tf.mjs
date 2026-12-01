@@ -1,0 +1,1 @@
+import{on as e,rn as t}from"./DRAiiyBy.mjs";import"./DOa9RD2F.mjs";import{l as n}from"./BvNzOYsR.mjs";var r=e(`overview`),i=async e=>{let i=e.tab?e.tab:t(r);r.set(i),await n(`fairnessStakeEngine`,{...e,tab:i})};export{i as t};
