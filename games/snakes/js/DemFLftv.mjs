@@ -1,0 +1,1 @@
+import{n as e}from"./Ew_gkf4C.mjs";import{o as t}from"./RS0Cmt0m.mjs";import{n}from"./6K2ACRYc.mjs";function r(e,t){return e.slice(0,t)}function i(i,a=1,o){return a=o||a===void 0?1:n(a),a<1||!t(i)?[]:r(e(i),a)}export{i as t};

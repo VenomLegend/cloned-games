@@ -1,0 +1,1 @@
+import{t as e}from"./7AZ9HFUG.mjs";import{t}from"./CbOgyK0a.mjs";function n(n,r,i){i&&typeof i!=`number`&&t(n,r,i)&&(r=i=void 0),n=e(n),r===void 0?(r=n,n=0):r=e(r),i=i===void 0?n<r?1:-1:e(i);let a=Math.max(Math.ceil((r-n)/(i||1)),0),o=Array(a);for(let e=0;e<a;e++)o[e]=n,n+=i;return o}export{n as t};

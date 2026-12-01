@@ -1,0 +1,1 @@
+var e=`games-for-you`;export{e as t};

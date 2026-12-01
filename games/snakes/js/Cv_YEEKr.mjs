@@ -1,0 +1,1 @@
+import{n as e}from"./Ew_gkf4C.mjs";import{o as t}from"./RS0Cmt0m.mjs";function n(e){return e[0]}function r(r){if(t(r))return n(e(r))}export{r as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./BQKhL3U-.mjs";function t(t){return e(t)}export{t};

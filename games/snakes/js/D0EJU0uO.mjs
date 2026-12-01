@@ -1,0 +1,1 @@
+import{o as e}from"./RS0Cmt0m.mjs";function t(e){return e.slice(0,-1)}function n(n){return e(n)?t(Array.from(n)):[]}export{n as t};
