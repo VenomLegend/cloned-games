@@ -1,0 +1,1 @@
+var e=(e,t)=>new Promise(n=>{[...e,null].reduce(async(r,i,a)=>{if(await r,i!==null)return t(i,a,e);n()},Promise.resolve())});export{e as t};

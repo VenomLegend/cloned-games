@@ -1,0 +1,1 @@
+import{n as e}from"./cpxErZK4.mjs";var t=(t,n)=>e.track(`stake_original_random_pick_count_toggled`,{gameSlug:t,value:n?`on`:`off`}),n=(t,n)=>e.track(`stake_original_clear_table_clicked`,{gameSlug:t,value:n}),r=(t,{painted:n,mode:r,pointerType:i})=>e.track(`stake_original_drag_select_ended`,{gameSlug:t,value:n,mode:r,pointerType:i});export{r as n,t as r,n as t};
