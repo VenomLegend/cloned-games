@@ -1,0 +1,1 @@
+var e={targetMultiplier:{id:`RtBgKl`}};export{e as t};
