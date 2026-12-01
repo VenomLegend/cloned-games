@@ -1,0 +1,1 @@
+import{t as e}from"./DZ3venUT.mjs";var t={offset:0,limit:10};function n({initial:n,refetch:r}){let i=n?.limit||t.limit,a=n?.offset||t.offset,o=e(i),s=e(a);return{limit:o,offset:s,loading:e(!1),loadingMore:e(!1),refetch:r,previous:()=>{s.update(e=>Math.max(0,e-i))},next:()=>{s.update(e=>e+i)}}}export{n as t};

@@ -1,0 +1,1 @@
+var e={previous:{id:`DHhJ7s`},next:{id:`hXzOVo`},results:({count:e})=>({id:`lltWos`,values:{count:e}}),page:{id:`6WdDG7`},pageOfTotal:({pageNumber:e,totalPages:t})=>({id:`6cyUGU`,values:{pageNumber:e,totalPages:t}})};export{e as t};

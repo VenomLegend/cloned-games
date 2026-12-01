@@ -1,0 +1,1 @@
+var e=e=>{if(e&&typeof e==`object`&&`errors`in e){let{errors:t}=e;if(Array.isArray(t))return t}return[]},t=t=>e(t).some(e=>e.errorType===`notFound`);export{t};

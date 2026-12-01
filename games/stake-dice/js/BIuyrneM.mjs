@@ -1,0 +1,1 @@
+import{t as e}from"./cKxpxoo9.mjs";var t=e({base:{riskLabel:{id:`cK6miM`},low:{id:`nTWWCZ`},classic:{id:`1gUYFw`},medium:{id:`agPptk`},high:{id:`yx_fMc`},autoPick:{id:`DtTz-d`},numbersToPick:{id:`hZ2Lid`},clear:{id:`onCYQg`},explanation:{id:`KlS0dq`},chance:{id:`K_vbck`}}});export{t};

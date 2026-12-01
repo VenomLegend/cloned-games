@@ -1,0 +1,1 @@
+var e={randomPick:{id:`DtTz-d`}};export{e as t};

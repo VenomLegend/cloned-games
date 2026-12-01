@@ -1,0 +1,1 @@
+var e=typeof window<`u`&&typeof window.matchMedia==`function`&&window.matchMedia(`(hover: hover)`).matches;export{e as t};
