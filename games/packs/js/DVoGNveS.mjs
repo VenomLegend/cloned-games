@@ -1,0 +1,1 @@
+import{n as e}from"./DvWEJQcv.mjs";import{s as t,t as n}from"./BgJO1GSU.mjs";var r=()=>e.data.allFeatureFlags?.sportsbookReleaseProbabilityOddsFormat===!0?t:n;export{r as t};

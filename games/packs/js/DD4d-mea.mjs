@@ -1,0 +1,1 @@
+import"./xihTtKlq.mjs";import{Cn as e,Ft as t,V as n,dn as r,et as i,fn as a,ln as o,pn as s,tt as c}from"./DRAiiyBy.mjs";var l=e=>s(`truncate`,e),u=()=>o(`truncate`);function d(o,s){a(s,!0),l(s.maxWidth);var u=c(),d=t(u);n(d,()=>s.children??e),i(o,u),r()}export{u as n,l as r,d as t};

@@ -1,0 +1,1 @@
+function e(e){return e!==null&&(typeof e==`object`||typeof e==`function`)}var t=/^(?:0|[1-9]\d*)$/;function n(e,n=2**53-1){switch(typeof e){case`number`:return Number.isInteger(e)&&e>=0&&e<n;case`symbol`:return!1;case`string`:return t.test(e)}}export{e as n,n as t};

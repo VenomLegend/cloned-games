@@ -1,0 +1,1 @@
+import{S as e}from"./DfZuFhd4.mjs";var t=new e,n=e=>{t.next({type:`changed`,limitId:e})};export{n,t};

@@ -1,0 +1,1 @@
+import{in as e,on as t}from"./DRAiiyBy.mjs";import"./DOa9RD2F.mjs";var n=(n,r=()=>{})=>typeof window<`u`?t(n,r):{...e(n,r),set:()=>{},update:()=>{}};export{n as t};

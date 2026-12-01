@@ -1,0 +1,1 @@
+import{n as e}from"./DvWEJQcv.mjs";import{s as t}from"./7ZnVdD2c.mjs";var n=async()=>(await t(),!e.url.searchParams.has(`modal`));export{n as t};

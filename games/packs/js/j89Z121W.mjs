@@ -1,0 +1,1 @@
+var e={main:`strategies`,sub:`saved`,key:`strategies_saved`},t=`location-tracker:shared`,n=`settings/`;export{t as n,e as r,n as t};

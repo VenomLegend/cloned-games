@@ -1,0 +1,1 @@
+var e={american:{id:`XFRyy9`},decimal:{id:`Sla4dA`},fractional:{id:`O2RpDG`},hongkong:{id:`znAjDz`},indonesian:{id:`BQukYF`},malaysian:{id:`14lck8`},probability:{id:`8ylcSz`},odds:{id:`xgz1zQ`}},t={probability:{id:`MiU_UD`}};export{t as n,e as t};

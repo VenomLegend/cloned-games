@@ -1,0 +1,1 @@
+var e=!1,t=!1,n=n=>{n.btc!==void 0&&(e=n.btc),n.eth!==void 0&&(t=n.eth)},r=()=>e,i=()=>t;export{i as n,n as r,r as t};

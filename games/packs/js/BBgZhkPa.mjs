@@ -1,0 +1,1 @@
+var e=`calc(100vw - 3vw - 10px - 16px)`;export{e as t};

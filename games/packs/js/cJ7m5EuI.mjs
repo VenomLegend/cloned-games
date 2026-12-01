@@ -1,0 +1,1 @@
+var e=(e=21)=>{let t=``,n=e|0;for(;n-->0;)t+=`useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict`[Math.random()*64|0];return t};export{e as t};

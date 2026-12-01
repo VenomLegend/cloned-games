@@ -1,0 +1,1 @@
+import{t as e}from"./D1Ffb9kd.mjs";function t(t,n=0,r={}){let{leading:i=!0,trailing:a=!0}=r;return e(t,n,{leading:i,maxWait:n,trailing:a})}var n=/^\/\[\[lang=language\]\]\/casino\/games\/[a-z-]+$/,r=(e,t)=>t&&e!==null&&n.test(e);export{t as n,r as t};

@@ -1,0 +1,1 @@
+import{i as e,l as t}from"./BvNzOYsR.mjs";import{t as n}from"./CRO2z1bQ.mjs";var r=e=>{try{n.next({type:`authOpenRequested`,tab:e.tab,source:e.source,ctaVariant:e.ctaVariant})}catch{}return t(`auth`,e)},i=t=>e(`auth`,t);export{r as n,i as t};

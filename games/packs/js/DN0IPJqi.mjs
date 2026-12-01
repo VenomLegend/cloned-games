@@ -1,0 +1,1 @@
+var e;(function(e){e[e.xs=12]=`xs`,e[e.sm=16]=`sm`,e[e.md=20]=`md`,e[e.lg=24]=`lg`,e[e.xl=28]=`xl`,e[e[`2xl`]=32]=`2xl`,e[e[`3xl`]=36]=`3xl`})(e||={});export{e as t};

@@ -1,0 +1,1 @@
+var e={betslip:{id:`5e5M-V`},activeBets:{id:`hUalY9`},settledBets:{id:`CjgM09`}};export{e as t};

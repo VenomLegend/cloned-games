@@ -1,0 +1,1 @@
+import{c as e,o as t}from"./RS0Cmt0m.mjs";function n(e){return Array.isArray(e)}function r(e,n=1){if(!t(e))return[];let r=[],a=Math.floor(n),o=(e,t)=>{for(let n=0;n<e.length;n++){let s=e[n];i(s)&&t<a?o(s,t+1):r.push(s)}};return o(Array.from(e),0),r}function i(t){return n(t)||e(t)||!!(t&&t[Symbol.isConcatSpreadable])}function a(e){return r(e,1)}export{a as t};

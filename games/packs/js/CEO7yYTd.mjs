@@ -1,0 +1,1 @@
+var e=(e,t)=>new Promise((n,r)=>{let i=t?.throw?()=>r(Error(`Wait timed out`)):n;setTimeout(i,e)}),t=e,n=e=>new Promise(t=>e(t));export{n,e as r,t};

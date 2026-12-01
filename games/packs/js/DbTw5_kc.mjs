@@ -1,0 +1,1 @@
+import{n as e}from"./DHfcdHWE.mjs";async function t(){try{let{value:t}=await e.getBooleanFlag(`engagementReleaseDiamondReloadClaimablePromotion`,!1);return t}catch{return!1}}export{t};

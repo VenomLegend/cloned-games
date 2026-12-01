@@ -1,0 +1,1 @@
+import{l as e}from"./BvNzOYsR.mjs";var t=t=>e(`automatedDepositBonus`,t);export{t};

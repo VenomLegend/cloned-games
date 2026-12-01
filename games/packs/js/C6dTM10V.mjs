@@ -1,0 +1,1 @@
+import{i as e}from"./MYVAsPVa.mjs";function t(t,n){e(t,n),window.location.reload()}export{t};

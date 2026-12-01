@@ -1,0 +1,1 @@
+import"./xihTtKlq.mjs";import{Cn as e,Pt as t,V as n,et as r,nt as i,yn as a}from"./DRAiiyBy.mjs";var o=i(`<div class="image-focus svelte-1iqh997"><!></div>`);function s(i,s){var c=o(),l=t(c);n(l,()=>s.children??e),a(c),r(i,c)}export{s as t};

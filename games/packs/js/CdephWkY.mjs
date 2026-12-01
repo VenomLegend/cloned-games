@@ -1,0 +1,1 @@
+var e=e=>{typeof window.requestIdleCallback==`function`?window.requestIdleCallback(e,{timeout:4e3}):window.setTimeout(e,2e3)},t=t=>{document.readyState===`complete`?e(t):window.addEventListener(`load`,()=>e(t),{once:!0})};export{t};

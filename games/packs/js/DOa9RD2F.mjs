@@ -1,0 +1,1 @@
+import{$ as e,Tt as t,rn as n}from"./DRAiiyBy.mjs";function r(r){let i,a=e(e=>{let t=!1,n=r.subscribe(n=>{i=n,t&&e()});return t=!0,n});function o(){return t()?(a(),i):n(r)}return`set`in r?{get current(){return o()},set current(e){r.set(e)}}:{get current(){return o()}}}export{r as t};

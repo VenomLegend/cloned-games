@@ -1,0 +1,1 @@
+import{l as e}from"./BvNzOYsR.mjs";var t=t=>e(`euServiceUpdate`,t);export{t};

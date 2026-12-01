@@ -1,0 +1,1 @@
+import{n as e,t}from"./CKD5LAkw.mjs";import{o as n}from"./RS0Cmt0m.mjs";function r(e,t){let n={};for(let r=0;r<e.length;r++){let i=e[r],a=t(i,r,e);Object.hasOwn(n,a)||(n[a]=[]),n[a].push(i)}return n}function i(e){return Array.isArray(e)?e:Array.from(e)}function a(a,o=e){return a==null?{}:r(n(a)?i(a):Object.values(a),t(o))}export{i as n,a as t};
