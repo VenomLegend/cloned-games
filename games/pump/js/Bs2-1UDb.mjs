@@ -1,0 +1,1 @@
+import"./CkVJInu9.mjs";import{p as e}from"./DCJGMekq.mjs";import{t}from"./RS0Cmt0m.mjs";var n=(n,r)=>{let i=`${n?.slug||``}${t.sportsbook.topSportImageSuffix}-${r}.png`,a=e(i);return{...n,gameCount:0,thumbnailUrl:a}},r=(e,t)=>e?.map(e=>({...n(e,t),type:e.sportType})).slice(0,50)||[];export{r as n,n as t};
