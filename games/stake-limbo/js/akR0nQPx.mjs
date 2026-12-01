@@ -1,0 +1,1 @@
+var e=`games-for-you-recommended-slots`,t=`trending-games`,n=`stake-originals`,r=`trending-sports`;export{r as i,n,t as r,e as t};
