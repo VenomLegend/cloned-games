@@ -1,0 +1,200 @@
+{
+  "game": {
+    "name": "Valkyrie Waylanders Forge",
+    "slug": "valkyrie-waylanders-forge",
+    "provider": "Pragmatic Play",
+    "sourceUrl": "https://stake.ac/casino/games/valkyrie-waylanders-forge",
+    "gridType": "6x5-tumble",
+    "cols": 6,
+    "rows": 5,
+    "targetRtp": 96.5,
+    "volatility": "High",
+    "bonusBuyMultiplier": 100,
+    "freeSpinsAwarded": 15,
+    "maxWinMultiplier": 5000
+  },
+  "theme": {
+    "tagline": "Precision cryptographic reels engineered for ultra volatility",
+    "accentPrimary": "#38bdf8",
+    "accentSecondary": "#c084fc",
+    "backdropGradient": "radial-gradient(circle at 50% 0%, rgba(56,189,248,0.2), rgba(192,132,252,0.12) 45%, #0b0f19 85%)",
+    "reelFrameBg": "rgba(11, 18, 33, 0.92)",
+    "bonusTitle": "Overclocked Bonus Spins",
+    "presetKey": "cyber"
+  },
+  "symbols": [
+    {
+      "id": "H1",
+      "code": "H1",
+      "name": "Volt Bolt",
+      "tier": "high",
+      "color": "#f59e0b",
+      "secondaryColor": "#fef08a",
+      "artType": "lightning",
+      "weight": 10,
+      "payouts": {
+        "8": 7.2,
+        "10": 21,
+        "12": 60
+      }
+    },
+    {
+      "id": "H2",
+      "code": "H2",
+      "name": "Quantum Crown",
+      "tier": "high",
+      "color": "#ec4899",
+      "secondaryColor": "#fbcfe8",
+      "artType": "crown",
+      "weight": 13,
+      "payouts": {
+        "8": 5.04,
+        "10": 14.7,
+        "12": 42
+      }
+    },
+    {
+      "id": "H3",
+      "code": "H3",
+      "name": "Chrono Glass",
+      "tier": "high",
+      "color": "#a855f7",
+      "secondaryColor": "#e9d5ff",
+      "artType": "hourglass",
+      "weight": 16,
+      "payouts": {
+        "8": 3.6,
+        "10": 10.5,
+        "12": 30
+      }
+    },
+    {
+      "id": "H4",
+      "code": "H4",
+      "name": "Cipher Ring",
+      "tier": "high",
+      "color": "#38bdf8",
+      "secondaryColor": "#bae6fd",
+      "artType": "ring",
+      "weight": 19,
+      "payouts": {
+        "8": 2.64,
+        "10": 7.7,
+        "12": 22
+      }
+    },
+    {
+      "id": "L1",
+      "code": "A",
+      "name": "Crimson Ruby",
+      "tier": "low",
+      "color": "#ef4444",
+      "secondaryColor": "#fecaca",
+      "artType": "gem-ruby",
+      "weight": 26,
+      "payouts": {
+        "8": 1.68,
+        "10": 4.9,
+        "12": 14
+      }
+    },
+    {
+      "id": "L2",
+      "code": "K",
+      "name": "Azure Sapphire",
+      "tier": "low",
+      "color": "#0ea5e9",
+      "secondaryColor": "#bae6fd",
+      "artType": "gem-sapphire",
+      "weight": 28,
+      "payouts": {
+        "8": 1.38,
+        "10": 4.02,
+        "12": 11.5
+      }
+    },
+    {
+      "id": "L3",
+      "code": "Q",
+      "name": "Emerald Shard",
+      "tier": "low",
+      "color": "#10b981",
+      "secondaryColor": "#a7f3d0",
+      "artType": "gem-emerald",
+      "weight": 30,
+      "payouts": {
+        "8": 1.14,
+        "10": 3.32,
+        "12": 9.5
+      }
+    },
+    {
+      "id": "L4",
+      "code": "J",
+      "name": "Amber Prism",
+      "tier": "low",
+      "color": "#eab308",
+      "secondaryColor": "#fef08a",
+      "artType": "gem-amber",
+      "weight": 32,
+      "payouts": {
+        "8": 0.96,
+        "10": 2.8,
+        "12": 8
+      }
+    },
+    {
+      "id": "L5",
+      "code": "10",
+      "name": "Amethyst Core",
+      "tier": "low",
+      "color": "#8b5cf6",
+      "secondaryColor": "#ddd6fe",
+      "artType": "gem-amethyst",
+      "weight": 34,
+      "payouts": {
+        "8": 0.78,
+        "10": 2.27,
+        "12": 6.5
+      }
+    },
+    {
+      "id": "WILD",
+      "code": "W",
+      "name": "Apex Wild",
+      "tier": "wild",
+      "color": "#38bdf8",
+      "secondaryColor": "#facc15",
+      "artType": "wild-star",
+      "weight": 7,
+      "payouts": {
+        "8": 12,
+        "10": 35,
+        "12": 100
+      },
+      "multiplierValues": [
+        2,
+        3,
+        5,
+        10,
+        25
+      ]
+    },
+    {
+      "id": "SCATTER",
+      "code": "S",
+      "name": "Prism Scatter",
+      "tier": "scatter",
+      "color": "#c084fc",
+      "secondaryColor": "#38bdf8",
+      "artType": "scatter-orb",
+      "weight": 5,
+      "payouts": {
+        "3": 3,
+        "4": 10,
+        "5": 50,
+        "6": 100
+      }
+    }
+  ]
+}
