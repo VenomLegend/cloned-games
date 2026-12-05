@@ -1,0 +1,1 @@
+import{t as e}from"./CuQ_QcSQ.mjs";var t=t=>({body:t.message,title:t.title,icon:e,type:`positive`});export{t};

@@ -1,0 +1,1 @@
+import{ln as e,on as t,pn as n}from"./DRAiiyBy.mjs";import"./DOa9RD2F.mjs";var r=`@gameStacked`,i=e=>{let i=t(e);return n(r,i),i},a=()=>e(r);export{a as n,i as t};

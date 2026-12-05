@@ -1,0 +1,1 @@
+import{m as e,p as t,t as n,v as r}from"./0dApylq8.mjs";function i(i){return e(function(e,a){n(i).subscribe(t(a,function(){return a.complete()},r)),!a.closed&&e.subscribe(a)})}export{i as t};

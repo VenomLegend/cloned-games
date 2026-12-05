@@ -1,0 +1,1 @@
+import{Kt as e}from"./CCp6QcoE.mjs";var t=t=>!!t&&(t.type===e.evenbet||t.allowRollover===!1),n=(n,r,i)=>t(n)&&(r??[]).some(t=>t?.currency===i&&(n?.type===e.evenbet||t.policyOverrides?.ignoreGameRestriction!==!0));export{t as n,n as t};

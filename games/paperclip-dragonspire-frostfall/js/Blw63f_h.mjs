@@ -1,0 +1,1 @@
+var e={fullscreen:{id:`3qkggm`},fullscreenText:{id:`ntQOxc`},exitFullscreenText:{id:`M-rHQO`}};export{e as t};

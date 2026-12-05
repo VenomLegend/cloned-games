@@ -1,0 +1,1 @@
+import{t as e}from"./DNG5JI7z.mjs";import{t}from"./0dApylq8.mjs";import{t as n}from"./DujO3NkD.mjs";import{d as r,h as i,p as a}from"./oTYmHdHX.mjs";function o(){var o=[...arguments],s=i(o),c=a(o,1/0),l=o;return l.length?l.length===1?t(l[0]):e(c)(r(l,s)):n}export{o as t};
