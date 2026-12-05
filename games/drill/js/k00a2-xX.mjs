@@ -1,0 +1,1 @@
+import{r as e}from"./BWaJ3C7D.mjs";import"./xihTtKlq.mjs";import{l as t,u as n}from"./DRAiiyBy.mjs";import{t as r}from"./DRTKDUF9.mjs";import{t as i}from"./CKM5NS-s.mjs";var a=e({default:()=>s}),o=new Set([`$$slots`,`$$events`,`$$legacy`]);function s(e,a){let s=t(a,o);r(e,n({get icon(){return i}},()=>s))}export{a as n,s as t};

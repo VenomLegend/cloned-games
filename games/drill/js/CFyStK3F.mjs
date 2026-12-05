@@ -1,0 +1,1 @@
+import{i as e}from"./CgyiS6d-.mjs";var t=()=>e(),n=e=>({countryOfBirth:e.countryOfBirth});export{n,t};

@@ -1,0 +1,1 @@
+import{i as e,l as t}from"./QUr1dcmR.mjs";var n=e=>t(`user`,e),r=t=>e(`user`,t);export{n,r as t};

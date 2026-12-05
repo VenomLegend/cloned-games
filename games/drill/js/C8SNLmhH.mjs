@@ -1,0 +1,1 @@
+import{t as e}from"./n42gEJ6v.mjs";var t=t=>({body:t?.message||{id:`fWsBTs`},title:{id:`SlfejT`},icon:e,type:`negative`});export{t};

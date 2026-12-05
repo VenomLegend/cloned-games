@@ -1,0 +1,1 @@
+import"./xihTtKlq.mjs";import{Cn as e,Pt as t,V as n,et as r,nt as i,yn as a}from"./DRAiiyBy.mjs";var o=i(`<div class="buttons svelte-92pxnf"><!></div>`);function s(i,s){var c=o(),l=t(c);n(l,()=>s.children??e),a(c),r(i,c)}export{s as t};

@@ -1,0 +1,1 @@
+var e=e=>(e.route.id,Object.values(e.params),e.untrack(()=>e.url.pathname));export{e as t};

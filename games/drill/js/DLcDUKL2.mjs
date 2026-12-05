@@ -1,0 +1,1 @@
+var e=e=>{e.forEach(e=>{let t=new Image;t.src=e})};export{e as t};

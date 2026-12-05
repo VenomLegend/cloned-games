@@ -1,0 +1,1 @@
+import{t as e}from"./n42gEJ6v.mjs";var t=()=>({body:{id:`sku22l`},title:{id:`SlfejT`},icon:e,type:`negative`});export{t};

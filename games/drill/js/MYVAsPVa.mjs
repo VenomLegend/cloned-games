@@ -1,0 +1,1 @@
+var e=()=>window.self!==window.top,t=`forcedReload`;function n(n,r){if(e())return;let i={reason:n,path:window.location.pathname,...r&&{cfRay:r}};try{sessionStorage.getItem(`forcedReload`)||sessionStorage.setItem(t,JSON.stringify(i))}catch{return}}var r=`openPage`,i=`pendingPageReports`;export{e as a,n as i,i as n,t as r,r as t};

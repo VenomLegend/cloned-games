@@ -1,0 +1,1 @@
+var e=e=>e,t=(e,t)=>Object.values(t).includes(e);export{t as n,e as t};

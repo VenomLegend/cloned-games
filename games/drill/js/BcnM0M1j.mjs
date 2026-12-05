@@ -1,0 +1,1 @@
+import{l as e}from"./QUr1dcmR.mjs";var t=t=>e(`moderation`,t);export{t};

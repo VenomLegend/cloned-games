@@ -1,0 +1,1 @@
+import{rn as e}from"./DRAiiyBy.mjs";import{t}from"./DZ3venUT.mjs";var n=t(null),r=()=>{let t=e(n);if(!t)throw Error(`Payments config is not set`);return t};export{n,r as t};

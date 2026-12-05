@@ -1,0 +1,1 @@
+var e=new Set([`dice`,`dragon-tower`,`limbo`,`plinko`,`slots-samurai`]),t=`stake-`,n=n=>e.has(n)?`${t}${n}`:void 0,r=n=>{let r=n.startsWith(t)?n.slice(6):void 0;return r&&e.has(r)?r:void 0},i=(e,t)=>e===t||n(e)===t||n(t)===e;export{n,i as r,r as t};

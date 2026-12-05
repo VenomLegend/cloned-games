@@ -1,0 +1,1 @@
+import{t as e}from"./DZ3venUT.mjs";var t=e(window.location.pathname);export{t};

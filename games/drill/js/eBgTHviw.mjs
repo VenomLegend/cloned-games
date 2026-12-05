@@ -1,0 +1,1 @@
+var e={stop:{id:`ygCKqB`},skipToContent:{id:`L2CVk3`},recentGames:{id:`Nn2gi7`},recommendedGames:{id:`vf7SyG`},trendingGames:{id:`VQ5vJb`},trendingSports:{id:`F1Wp4D`},trendingSectionNoData:{id:`tMFDem`},consoleWarning:e=>({id:`-0Cdx4`,values:{site:e}})};export{e as t};

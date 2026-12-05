@@ -1,0 +1,1 @@
+import"./xihTtKlq.mjs";import{S as e,dn as t,et as n,fn as r,l as i,nt as a}from"./DRAiiyBy.mjs";function o(){return{"aria-hidden":!0}}var s=new Set([`$$slots`,`$$events`,`$$legacy`]),c=a(`<div></div>`);function l(a,l){r(l,!0);let u=i(l,s),d=o();var f=c();e(f,()=>({...u,...d,"data-slot":`skeleton`})),n(a,f),t()}var u=l;export{u as t};

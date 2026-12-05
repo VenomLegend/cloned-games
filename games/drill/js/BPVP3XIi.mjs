@@ -1,0 +1,1 @@
+var e=(e,t)=>{let n=n=>{e.contains(n.target)||t(n)};return document.addEventListener(`mousedown`,n),document.addEventListener(`touchstart`,n),{destroy:()=>{document.removeEventListener(`mousedown`,n),document.removeEventListener(`touchstart`,n)}}};export{e as t};

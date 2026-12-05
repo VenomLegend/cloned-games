@@ -1,0 +1,1 @@
+import{t as e}from"./DbG9VQqg.mjs";var t=e({base:{gamesForYou:{id:`vf7SyG`},savedGames:{id:`Tq9BsA`},viewAllSavedGames:{id:`CopRt1`},following:{id:`y6sq5j`},continuePlaying:{id:`Nn2gi7`},notAvailableInRegion:{id:`XafAh1`},noResults:{id:`0T2SL3`},released:{id:`Aop2y9`},rtp:{id:`Kw6vXn`}}});export{t};

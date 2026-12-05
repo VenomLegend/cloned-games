@@ -1,0 +1,1 @@
+var e=e=>/^\d*\.?\d*$/.test(e),t=e=>/e/i.test(String(e))?e.toFixed(20).replace(/\.?0+$/,``):String(e);export{t as n,e as t};

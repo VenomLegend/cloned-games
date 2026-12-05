@@ -1,0 +1,1 @@
+import{t as e}from"./C80CmMmH.mjs";var t=()=>e.affiliate?.visibility!==`never`&&e.affiliate?.visibility!==`acpOnly`,n=t();e.affiliate?.visibility;export{n,t};

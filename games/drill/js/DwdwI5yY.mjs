@@ -1,0 +1,1 @@
+import{S as e}from"./Blk64b24.mjs";var t=new e;new e;var n=t.subscribe.bind(t);export{n,t};

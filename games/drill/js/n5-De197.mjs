@@ -1,0 +1,1 @@
+var e=({product:e,path:t})=>{if(e!==`eu`||!t)return!1;let n=t.replace(/\/+$/,``)||`/`;return n===`/`||/^\/[a-z]{2}(?:-[a-z]{2})?$/i.test(n)};export{e as t};

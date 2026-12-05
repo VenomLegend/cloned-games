@@ -1,0 +1,1 @@
+import{r as e}from"./C569Ellc.mjs";import"./C-2l08yN.mjs";function t({url:t,query:n,gotoOptions:r}){let i=new URLSearchParams(Object.fromEntries(t.searchParams));for(let[e,t]of Object.entries(n))t===``?i.delete(e):i.set(e,t);return e(t.pathname+`?`+i.toString(),r)}export{t};

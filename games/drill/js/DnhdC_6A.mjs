@@ -1,0 +1,1 @@
+import{n as e}from"./DLmVZ833.mjs";import{s as t}from"./-TjCf_f2.mjs";var n=async()=>(await t(),!e.url.searchParams.has(`modal`));export{n as t};

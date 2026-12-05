@@ -1,0 +1,1 @@
+import{nn as e}from"./DRAiiyBy.mjs";import"./DOa9RD2F.mjs";import{a as t}from"./BhKzNVnb.mjs";import{l as n}from"./B657Q3Jk.mjs";var r=e(t,e=>e?`-${n.headerHeight} 0px -${n.mobileFooterHeight} 0px`:`0px`);export{r as t};

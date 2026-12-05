@@ -1,0 +1,1 @@
+var e=e=>`wageringRestrictionLiftedModalShown:${e}`,t=new Set,n=n=>{if(t.has(n))return!0;try{return localStorage.getItem(e(n))===`1`}catch{return!1}},r=n=>{t.add(n);try{localStorage.setItem(e(n),`1`)}catch{}},i=n=>{t.delete(n);try{localStorage.removeItem(e(n))}catch{}};export{n,r,i as t};

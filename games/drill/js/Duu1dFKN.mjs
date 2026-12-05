@@ -1,0 +1,1 @@
+import{n as e}from"./292hGl5R.mjs";import{o as t}from"./C80CmMmH.mjs";function n(e){return e[e.length-1]}function r(r){if(t(r)&&r.length!==0)return n(e(r))}export{r as t};

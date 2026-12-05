@@ -1,0 +1,1 @@
+import{l as e}from"./QUr1dcmR.mjs";var t=t=>e(`wallet`,{faceVerificationAttemptId:void 0,faceVerificationState:void 0,...t});export{t};

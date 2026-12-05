@@ -1,0 +1,1 @@
+import{t as e}from"./CxD6p059.mjs";import{n as t,r as n,t as r}from"./Cu0eD98g.mjs";function i(i){let a=t(r(n(i)));if(a.length===0)return``;let[o,...s]=a;return`${o.toLowerCase()}${s.map(t=>e(t)).join(``)}`}export{i as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./C8zECHZI.mjs";function t(t){return t?(t=e(t),t===1/0||t===-1/0?(t<0?-1:1)*Number.MAX_VALUE:t===t?t:0):t===0?t:0}export{t};

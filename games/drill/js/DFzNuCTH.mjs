@@ -1,0 +1,1 @@
+import{t as e}from"./DZ3venUT.mjs";import{i as t}from"./C569Ellc.mjs";import"./C-2l08yN.mjs";import{a as n}from"./DRAiiyBy.mjs";function r(r){let i=e(!1),a=async()=>{i.set(!0);try{await t(r)}finally{i.set(!1)}};return{namespace:r,refetch:a,loading:i,refetchEvery:e=>{n(()=>{let t=setInterval(()=>{a()},e);return()=>{clearInterval(t)}})}}}export{r as t};

@@ -1,0 +1,1 @@
+var e=`fiat_number_locale`;export{e as t};

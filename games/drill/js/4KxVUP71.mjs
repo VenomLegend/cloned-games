@@ -1,0 +1,1 @@
+var e=e=>e?`${e}${e.includes(`?`)?`&`:`?`}bg-remove=true`:``;export{e as t};

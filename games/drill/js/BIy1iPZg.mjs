@@ -1,0 +1,1 @@
+import{on as e}from"./DRAiiyBy.mjs";import"./DOa9RD2F.mjs";var t=(()=>{let t=e({activePanel:`betSlip`});return{subscribe:t.subscribe,updatePanel:e=>{t.update(t=>({...t,activePanel:e}))}}})();export{t};

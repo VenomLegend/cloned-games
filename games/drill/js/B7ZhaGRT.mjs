@@ -1,0 +1,1 @@
+var e=[`group`,`subTab`],t=(t,n)=>e.filter(e=>n[e]).reduce(e=>e.slice(0,e.lastIndexOf(`/`)),t);export{t as n,e as t};

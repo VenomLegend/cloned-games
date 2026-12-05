@@ -1,0 +1,1 @@
+import{l as e}from"./QUr1dcmR.mjs";var t=e=>{let t,n=()=>{let e=t;t=void 0,e?.()};return{start:(...r)=>{n(),t=e(...r)},stop:n}},n=t=>e(`kycBanned`,t);export{t as n,n as t};

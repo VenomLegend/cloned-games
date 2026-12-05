@@ -1,0 +1,1 @@
+var e=e=>e!=null&&Number.isFinite(e)&&e>=1?1/e:null;export{e as t};

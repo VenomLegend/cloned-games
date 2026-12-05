@@ -1,0 +1,1 @@
+import{S as e}from"./Blk64b24.mjs";var t=new e,n=e=>{t.next({type:`changed`,limitId:e})};export{n,t};

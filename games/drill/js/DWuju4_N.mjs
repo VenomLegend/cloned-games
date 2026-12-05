@@ -1,0 +1,1 @@
+import{sn as e}from"./DRAiiyBy.mjs";var[t,n]=e();export{n,t};

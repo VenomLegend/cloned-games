@@ -1,0 +1,1 @@
+import{n as e}from"./BsY2X97w.mjs";import{t}from"./BspzuH22.mjs";var n=(n,r)=>{let i={moment:r.moment,channel:r.channel,share_id:r.share_id};t({event:n,...i}),e.track(n,i)};export{n as t};

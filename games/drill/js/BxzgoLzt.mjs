@@ -1,0 +1,1 @@
+var e=({durationMinutes:e,i18n:t,messages:n})=>{let r=e=>t._(e),i=Math.floor(e/60),a=e%60;return i===0?`${e} ${r(e===1?n.minute:n.minutes)}`:a===0?`${i} ${r(i===1?n.hour:n.hours)}`:`${`${i} ${r(i===1?n.hour:n.hours)}`} ${`${a} ${r(a===1?n.minute:n.minutes)}`}`};export{e as t};

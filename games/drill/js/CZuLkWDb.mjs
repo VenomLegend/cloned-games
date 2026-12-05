@@ -1,0 +1,1 @@
+import{t as e}from"./Cm-25XGB.mjs";var t=()=>({title:{id:`g0zQVg`},body:{id:`-0uKwx`},icon:e,type:`negative`});export{t};

@@ -1,0 +1,1 @@
+var e=({windowName:e=`Connect With OAuth`,url:t})=>{let n=screen.width/2-300,r=`location=0, status=0, width=600, height=600, top=${screen.height/2-300}, left=${n}`;return window.open(t,e,r)};export{e as t};

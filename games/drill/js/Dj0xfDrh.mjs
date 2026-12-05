@@ -1,0 +1,1 @@
+function e(){return performance.getEntriesByType(`navigation`)[0]?.type}export{e as t};

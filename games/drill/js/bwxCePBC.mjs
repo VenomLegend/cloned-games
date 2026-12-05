@@ -1,0 +1,1 @@
+import{t as e}from"./C80CmMmH.mjs";var t=(t,n=e)=>n.complianceFeatures.euExitModeEnabled&&!t,n=async(n,r=e)=>r.complianceFeatures.euExitModeEnabled&&t(!!(await n.parent()).session?.isAuthenticated,r);export{n,t};

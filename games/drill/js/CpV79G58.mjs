@@ -1,0 +1,1 @@
+import"./xihTtKlq.mjs";import{a as e,dn as t,fn as n}from"./DRAiiyBy.mjs";function r(r,i){n(i,!0),e(i.onmount),t()}export{r as t};

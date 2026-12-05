@@ -1,0 +1,1 @@
+import{n as e}from"./YOK4W3hO.mjs";function t(e){return e.substring(0,1).toUpperCase()+e.substring(1)}function n(n){return t(e(n))}export{n as t};

@@ -1,0 +1,1 @@
+var e=/^game_kurator_group[./](.+)$/i;function t(t){return!!t&&e.test(t)}function n(t){if(!t)return``;let n=e.exec(t);return n?n[1].replace(/[_-]+/g,` `).trim():t}export{n,t};

@@ -1,0 +1,1 @@
+import{t as e}from"./DjN-PDlN.mjs";var t=({availability:e,isAuthenticated:t})=>e===`enabled`||e===`authenticatedOnly`&&t,n=async({availability:e,isAuthenticated:t})=>e===`authenticatedOnly`?typeof t==`function`?t():t:e===`enabled`,r=async t=>{await n(t)||e(404,`Not available`)};export{t as n,n as r,r as t};

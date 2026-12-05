@@ -1,0 +1,1 @@
+import{a as e,i as t,n}from"./CjxnTdcP.mjs";var r=`session`,i=t=>e(r,t,{secure:!0}),a=()=>n(r)??null,o=()=>{let e=n(r);return!!(e&&e.length!==0)},s=()=>t(r);export{i,o as n,s as r,a as t};

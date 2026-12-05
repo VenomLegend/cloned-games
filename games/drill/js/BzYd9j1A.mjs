@@ -1,0 +1,1 @@
+import{ln as e,pn as t}from"./DRAiiyBy.mjs";var n=`@@deviceInfo`,r=()=>{let e={touchScreen:`ontouchstart`in window||navigator.maxTouchPoints>0};return t(n,e),e},i=()=>e(n)??{touchScreen:!1};export{r as n,i as t};

@@ -1,0 +1,1 @@
+import{rn as e}from"./DRAiiyBy.mjs";import"./DOa9RD2F.mjs";import{a as t}from"./BhKzNVnb.mjs";var n=n=>{if(typeof window<`u`){let r=n??document.getElementById(`scrollable`);r&&(r.scrollTo({top:0}),e(t)&&r.scrollIntoView())}},r=e=>{let t=document.querySelector(e);t&&t.scrollIntoView({behavior:`smooth`})};export{n,r as t};

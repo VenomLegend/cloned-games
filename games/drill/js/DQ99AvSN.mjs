@@ -1,0 +1,1 @@
+import{o as e}from"./C80CmMmH.mjs";function t(t){if(!e(t))return{};let n={};for(let e=0;e<t.length;e++){let[r,i]=t[e];n[r]=i}return n}export{t};

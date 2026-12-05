@@ -1,0 +1,1 @@
+import{t as e}from"./59LJ5J_G.mjs";function t(t,n){if(!t||!t.length)return 0;n!=null&&(n=e(n));let r;for(let e=0;e<t.length;e++){let i=n?n(t[e]):t[e];i!==void 0&&(r===void 0?r=i:r+=i)}return r}export{t};

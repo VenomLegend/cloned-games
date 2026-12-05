@@ -1,0 +1,1 @@
+import{t as e}from"./C80CmMmH.mjs";var t=t=>(e?.i18n?.messageOverlays??[`base`]).reduce((e,n)=>{let r=t[n];return r?{...e,...r}:e},{});export{t};

@@ -1,0 +1,1 @@
+var e=(e,t)=>Math.random()*(t-e)+e,t=async(t,n,r,i,a)=>{let o;if(n<=0)throw Error(`Retries must be a positive number.`);for(let s=0;s<n;s++)try{return await t()}catch(t){o=t;let c=r;a?.type===`linear`&&(c+=s*r),a?.type===`exponential`&&(c*=a.factor**+s),i&&(c+=e(i[0],i[1])),s<n-1&&await new Promise(e=>setTimeout(e,c))}throw o||Error(`Retry failed: Unknown error.`)};export{t};

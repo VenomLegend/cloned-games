@@ -1,0 +1,1 @@
+import{rn as e}from"./DRAiiyBy.mjs";import"./DZ3venUT.mjs";import{c as t}from"./Cndu3ul1.mjs";import"./C80CmMmH.mjs";var n=()=>e(t)?.data?.session?.locale;export{n as t};

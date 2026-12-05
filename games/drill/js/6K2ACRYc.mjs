@@ -1,0 +1,1 @@
+import{t as e}from"./7AZ9HFUG.mjs";function t(e){let t=e?.constructor;return e===(typeof t==`function`?t.prototype:Object.prototype)}function n(t){let n=e(t),r=n%1;return r?n-r:n}function r(e,t){if(e=n(e),e<1||!Number.isSafeInteger(e))return[];let r=Array(e);for(let n=0;n<e;n++)r[n]=typeof t==`function`?t(n):n;return r}export{n,t as r,r as t};

@@ -1,0 +1,1 @@
+var e=(e,t)=>{let{width:n=600,quality:r=80,fit:i=`max`}=t??{};return`${e}?q=${r}&auto=format&fit=${i}&w=${n}`};export{e as t};

@@ -1,0 +1,1 @@
+var e=`navigation-container-header`;export{e as t};
