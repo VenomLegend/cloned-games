@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>San Quentin xWays — Nolimit City Clone</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <main class="cabinet">
+      <header class="cabinet-header">
+        <div>
+          <p class="provider-kicker">Nolimit City · MEGAWAYS · RTP 96.08%</p>
+          <h1>San Quentin xWays</h1>
+        </div>
+        <div class="header-actions">
+          <button id="btn-fairness" type="button">Fairness</button>
+          <button id="btn-mute" type="button">Sound: ON</button>
+        </div>
+      </header>
+
+      <section class="stage-wrap">
+        <div id="reel-grid" class="reel-grid" data-cols="6" data-rows="4"></div>
+        <div id="win-banner" class="win-banner hidden"></div>
+      </section>
+
+      <footer class="control-bar">
+        <div class="stat-group">
+          <div><span class="label">Balance</span><strong id="val-balance">$10,000.00</strong></div>
+          <div><span class="label">Bet</span><strong id="val-bet">$2.00</strong></div>
+          <div><span class="label">Last Win</span><strong id="val-win">$0.00</strong></div>
+        </div>
+        <div class="action-group">
+          <button id="btn-bet-down" type="button">-</button>
+          <button id="btn-bet-up" type="button">+</button>
+          <button id="btn-bonus-buy" type="button">Bonus Buy (100x)</button>
+          <button id="btn-spin" class="primary" type="button">SPIN</button>
+        </div>
+      </footer>
+    </main>
+
+    <dialog id="fairness-modal">
+      <h2>Provably Fair Verification</h2>
+      <p>Server Seed Hash: <code id="pf-hash"></code></p>
+      <p>Client Seed: <code id="pf-client"></code></p>
+      <p>Nonce: <code id="pf-nonce">0</code></p>
+      <button id="btn-close-fairness" type="button">Close</button>
+    </dialog>
+
+    <script type="module" src="./js/game.js"></script>
+  </body>
+</html>

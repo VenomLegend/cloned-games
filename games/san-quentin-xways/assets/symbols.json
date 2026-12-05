@@ -1,0 +1,200 @@
+{
+  "game": {
+    "name": "San Quentin xWays",
+    "slug": "san-quentin-xways",
+    "provider": "Nolimit City",
+    "sourceUrl": "https://www.nolimitcity.com/games/san-quentin-xways",
+    "gridType": "megaways",
+    "cols": 6,
+    "rows": 4,
+    "targetRtp": 96.08,
+    "volatility": "Extreme",
+    "bonusBuyMultiplier": 100,
+    "freeSpinsAwarded": 10,
+    "maxWinMultiplier": 15000
+  },
+  "theme": {
+    "tagline": "High-stakes frontier shootout with lethal duel multipliers",
+    "accentPrimary": "#f59e0b",
+    "accentSecondary": "#ef4444",
+    "backdropGradient": "radial-gradient(circle at 50% 0%, rgba(245,158,11,0.18), rgba(239,68,68,0.10) 45%, #0b0f19 85%)",
+    "reelFrameBg": "rgba(20, 14, 18, 0.92)",
+    "bonusTitle": "Dead Man Duel Bonus",
+    "presetKey": "western"
+  },
+  "symbols": [
+    {
+      "id": "H1",
+      "code": "H1",
+      "name": "Outlaw Skull",
+      "tier": "high",
+      "color": "#f59e0b",
+      "secondaryColor": "#fef08a",
+      "artType": "skull",
+      "weight": 10,
+      "payouts": {
+        "3": 15,
+        "4": 45,
+        "5": 144
+      }
+    },
+    {
+      "id": "H2",
+      "code": "H2",
+      "name": "Marshal Crown",
+      "tier": "high",
+      "color": "#ec4899",
+      "secondaryColor": "#fbcfe8",
+      "artType": "crown",
+      "weight": 13,
+      "payouts": {
+        "3": 10.5,
+        "4": 31.5,
+        "5": 100.8
+      }
+    },
+    {
+      "id": "H3",
+      "code": "H3",
+      "name": "Cursed Chalice",
+      "tier": "high",
+      "color": "#a855f7",
+      "secondaryColor": "#e9d5ff",
+      "artType": "chalice",
+      "weight": 16,
+      "payouts": {
+        "3": 7.5,
+        "4": 22.5,
+        "5": 72
+      }
+    },
+    {
+      "id": "H4",
+      "code": "H4",
+      "name": "Bandit Ring",
+      "tier": "high",
+      "color": "#38bdf8",
+      "secondaryColor": "#bae6fd",
+      "artType": "ring",
+      "weight": 19,
+      "payouts": {
+        "3": 5.5,
+        "4": 16.5,
+        "5": 52.8
+      }
+    },
+    {
+      "id": "L1",
+      "code": "A",
+      "name": "Crimson Ruby",
+      "tier": "low",
+      "color": "#ef4444",
+      "secondaryColor": "#fecaca",
+      "artType": "gem-ruby",
+      "weight": 26,
+      "payouts": {
+        "3": 3.5,
+        "4": 10.5,
+        "5": 33.6
+      }
+    },
+    {
+      "id": "L2",
+      "code": "K",
+      "name": "Azure Sapphire",
+      "tier": "low",
+      "color": "#0ea5e9",
+      "secondaryColor": "#bae6fd",
+      "artType": "gem-sapphire",
+      "weight": 28,
+      "payouts": {
+        "3": 2.88,
+        "4": 8.63,
+        "5": 27.6
+      }
+    },
+    {
+      "id": "L3",
+      "code": "Q",
+      "name": "Emerald Shard",
+      "tier": "low",
+      "color": "#10b981",
+      "secondaryColor": "#a7f3d0",
+      "artType": "gem-emerald",
+      "weight": 30,
+      "payouts": {
+        "3": 2.38,
+        "4": 7.13,
+        "5": 22.8
+      }
+    },
+    {
+      "id": "L4",
+      "code": "J",
+      "name": "Amber Prism",
+      "tier": "low",
+      "color": "#eab308",
+      "secondaryColor": "#fef08a",
+      "artType": "gem-amber",
+      "weight": 32,
+      "payouts": {
+        "3": 2,
+        "4": 6,
+        "5": 19.2
+      }
+    },
+    {
+      "id": "L5",
+      "code": "10",
+      "name": "Amethyst Core",
+      "tier": "low",
+      "color": "#8b5cf6",
+      "secondaryColor": "#ddd6fe",
+      "artType": "gem-amethyst",
+      "weight": 34,
+      "payouts": {
+        "3": 1.63,
+        "4": 4.88,
+        "5": 15.6
+      }
+    },
+    {
+      "id": "WILD",
+      "code": "W",
+      "name": "VS Multiplier",
+      "tier": "wild",
+      "color": "#38bdf8",
+      "secondaryColor": "#facc15",
+      "artType": "wild-star",
+      "weight": 7,
+      "payouts": {
+        "3": 25,
+        "4": 75,
+        "5": 240
+      },
+      "multiplierValues": [
+        2,
+        3,
+        5,
+        10,
+        25
+      ]
+    },
+    {
+      "id": "SCATTER",
+      "code": "S",
+      "name": "Duel Revolver",
+      "tier": "scatter",
+      "color": "#c084fc",
+      "secondaryColor": "#38bdf8",
+      "artType": "scatter-orb",
+      "weight": 5,
+      "payouts": {
+        "3": 3,
+        "4": 10,
+        "5": 50,
+        "6": 100
+      }
+    }
+  ]
+}
