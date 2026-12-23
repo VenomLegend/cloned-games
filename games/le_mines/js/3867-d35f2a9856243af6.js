@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcasino_frontend=self.webpackChunkcasino_frontend||[]).push([["3867"],{10342(e,n,a){a.r(n);a.d(n,{default:()=>s.default});var s=a(14296)}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcasino_frontend=self.webpackChunkcasino_frontend||[]).push([["5418"],{57473(e,n,s){var t=s(97873),u=s(14296);e.exports={default:function(){return(0,t.jsx)(u.default,{subpage:"tos"})}}}}]);

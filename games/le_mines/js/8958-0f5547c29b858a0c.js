@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcasino_frontend=self.webpackChunkcasino_frontend||[]).push([["8958"],{14477(e,n,t){t.r(n);t.d(n,{default:()=>f});var a=t(62641),u=t(68758);function f(){return a.default.createElement(u.default,{subpage:"verification"})}}}]);

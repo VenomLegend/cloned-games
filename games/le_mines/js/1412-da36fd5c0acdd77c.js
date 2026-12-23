@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcasino_frontend=self.webpackChunkcasino_frontend||[]).push([["1412"],{17039(e,n,t){t.r(n);t.d(n,{default:()=>s});var u=t(62641),a=t(68758);function s(){return u.default.createElement(a.default,{subpage:"bonuses"})}}}]);

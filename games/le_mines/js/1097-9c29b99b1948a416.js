@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcasino_frontend=self.webpackChunkcasino_frontend||[]).push([["1097"],{68816(e,n,t){t.r(n);t.d(n,{default:()=>s});var a=t(62641),u=t(68758);function s(){return a.default.createElement(u.default,{subpage:"deposit"})}}}]);

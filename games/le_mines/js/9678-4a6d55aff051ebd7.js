@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcasino_frontend=self.webpackChunkcasino_frontend||[]).push([["9678"],{733(e,n,s){var a=s(97873),t=s(14296);e.exports={default:function(){return(0,a.jsx)(t.default,{subpage:"aml"})}}}}]);
